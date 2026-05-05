@@ -175,7 +175,7 @@ India has over 500 million Hindi speakers and millions of Punjabi speakers, yet 
 
 **Subrat Gupta**
 - 🐙 GitHub: [github.com/SubratGupta0506](https://github.com/SubratGupta0506)
-- 💼 LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+- 💼 LinkedIn: [www.linkedin.com/in/subrat-gupta-656a45354](https://linkedin.com/in/your-profile)
 
 ---
 
